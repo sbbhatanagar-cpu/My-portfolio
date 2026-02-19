@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavishya Bhatnagar | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .glass-dark {
+            background: rgba(25, 25, 25, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(-45deg, #1a1a1a, #2d1b33, #162a31, #0d1a17);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .text-gradient {
+            background: linear-gradient(to bottom right, #ffffff, #a1a1a1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gradient-bg"></div>
+
+    <nav class="fixed top-0 w-full z-50 glass-dark border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <span class="font-bold tracking-tight text-2xl">BB<span class="text-blue-500">.DEV</span></span>
+            <div class="hidden md:flex space-x-10 text-sm font-medium text-gray-400">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+            <button onclick="toggleModal()" class="bg-white text-black px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all active:scale-95">
+                Contact
+            </button>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center pt-24 px-6 text-center">
+        <div data-aos="fade-up" data-aos-duration="1000">
+            <div class="mb-8 flex justify-center">
+                <div class="w-32 h-32 md:w-44 md:h-44 rounded-full overflow-hidden border-4 border-white/10 shadow-2xl">
+                    <img src="my-image.jpeg" alt="Bhavishya Bhatnagar" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-8xl font-bold tracking-tighter mb-8 text-gradient">
+                Building Clean Interfaces.<br>Learning Scalable Systems.
+            </h1>
+            <p class="max-w-2xl mx-auto text-xl md:text-2xl text-gray-400 font-light mb-12 leading-relaxed">
+                Frontend Developer transitioning into <span class="text-white font-medium">Full-Stack MERN Engineering</span> with strong fundamentals in HTML, CSS, and JavaScript.
+            </p>
+            
+            <div class="max-w-xl mx-auto mb-12 p-8 rounded-[2.5rem] bg-white/5 border border-white/10" data-aos="zoom-in" data-aos-delay="200">
+                <p class="text-gray-300 italic mb-6">"Bypass the small talk—if you have a vision, I have the code. Let's skip the long interviews and start building your project today."</p>
+                <a href="https://wa.me/919756686683?text=Hi%20Bhavishya,%20I%20have%20a%20project%20for%20you." target="_blank" class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105 shadow-lg shadow-green-500/20">
+                    <i data-lucide="send" class="w-5 h-5"></i> Send Project Details
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="#projects" class="bg-white text-black px-10 py-4 rounded-full text-lg font-bold hover:bg-gray-200 transition-all">View Projects</a>
+                <a href="#contact" class="px-10 py-4 rounded-full text-lg font-bold border border-white/20 hover:bg-white/5 transition-all">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 max-w-3xl mx-auto text-center" data-aos="fade-up">
+        <p class="text-xl text-gray-400 leading-relaxed">
+            I design and build responsive web applications with performance, usability, and clean architecture in mind. Currently expanding my expertise into backend systems using Node.js, Express, and MongoDB.
+        </p>
+    </section>
+
+    <section id="about" class="py-32 px-6 max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">About My Journey</h2>
+        <div class="grid md:grid-cols-2 gap-16 text-lg text-gray-400 leading-relaxed">
+            <div data-aos="fade-right">
+                <p class="mb-8">
+                    I started my web development journey by building static websites using pure HTML, CSS, and JavaScript. This phase helped me deeply understand structure, styling systems, browser behavior, and responsive layouts.
+                </p>
+                <p>
+                    After building multiple static and interactive websites, I decided to move toward dynamic and scalable applications. Currently, I am learning and building projects using the <strong>MERN stack</strong> (MongoDB, Express.js, React.js, Node.js).
+                </p>
+            </div>
+            <div data-aos="fade-left">
+                <p class="mb-8">
+                    I regularly build small utilities, UI components, and backend experiments and push them to GitHub. I also leverage AI tools to accelerate development, improve debugging, and understand backend architecture more efficiently.
+                </p>
+                <div class="p-8 rounded-[2rem] bg-white/5 border border-white/10">
+                    <p class="text-white font-bold mb-3">Professional Goal:</p>
+                    <p>My goal is to transition into a full-stack developer role where I can build production-ready, scalable web applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-32 bg-zinc-950/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-20 text-center" data-aos="fade-up">Technical Arsenal</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-dark p-10 rounded-[2.5rem]" data-aos="fade-up">
+                    <i data-lucide="monitor" class="mb-8 text-blue-400 w-10 h-10"></i>
+                    <h3 class="text-2xl font-bold mb-6">Frontend</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>HTML5 / CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>DOM Manipulation</li>
+                        <li>Responsive Design</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="glass-dark p-10 rounded-[2.5rem]" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="database" class="mb-8 text-green-400 w-10 h-10"></i>
+                    <h3 class="text-2xl font-bold mb-6">Backend <span class="text-xs font-normal bg-green-500/20 text-green-400 px-3 py-1 rounded-full ml-2">Learning</span></h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>Node.js & Express.js</li>
+                        <li>REST API development</li>
+                        <li>MongoDB</li>
+                        <li>Authentication & Auth</li>
+                        <li>CRUD operations</li>
+                    </ul>
+                </div>
+                <div class="glass-dark p-10 rounded-[2.5rem]" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="terminal" class="mb-8 text-purple-400 w-10 h-10"></i>
+                    <h3 class="text-2xl font-bold mb-6">Tools & Workflow</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>Git & GitHub</li>
+                        <li>VS Code / Postman</li>
+                        <li>Chrome DevTools</li>
+                        <li>AI-assisted development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-6 max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-6" data-aos="fade-up">Live Projects</h2>
+    <p class="text-gray-400 mb-16 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Functional, production-ready applications built with a focus on user experience and clean code.</p>
+    
+    <div class="grid md:grid-cols-2 gap-10 text-left">
+        <a href="https://cabsa.in" target="_blank" class="project-card group glass-dark rounded-[2.5rem] overflow-hidden transition-all duration-500 block" data-aos="fade-up">
+            <div class="h-64 overflow-hidden relative">
+                <img src="cabsa.in.jpeg.png" alt="Cabsa.in Preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i data-lucide="external-link" class="w-10 h-10 text-white"></i>
+                </div>
+            </div>
+            <div class="p-10">
+                <h3 class="text-2xl font-bold mb-4">Cabsa.in</h3>
+                <p class="text-gray-400 mb-6">A fully responsive business platform implemented with modern layout practices and performance optimization.</p>
+                <span class="text-xs uppercase tracking-widest font-bold px-4 py-2 bg-white/5 rounded-full border border-white/10 text-blue-400">Live Website</span>
+            </div>
+        </a>
+
+        <a href="https://bsagac.com" target="_blank" class="project-card group glass-dark rounded-[2.5rem] overflow-hidden transition-all duration-500 block" data-aos="fade-up" data-aos-delay="100">
+            <div class="h-64 overflow-hidden relative">
+                <img src="bsagac.com.png" alt="Bsagac.com Preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i data-lucide="external-link" class="w-10 h-10 text-white"></i>
+                </div>
+            </div>
+            <div class="p-10">
+                <h3 class="text-2xl font-bold mb-4">Bsagac.com</h3>
+                <p class="text-gray-400 mb-6">Professional web presence featuring clean architecture and interactive UI components.</p>
+                <span class="text-xs uppercase tracking-widest font-bold px-4 py-2 bg-white/5 rounded-full border border-white/10 text-blue-400">Live Website</span>
+            </div>
+        </a>
+    </div>
+
+    <div class="mt-20 p-12 rounded-[3rem] bg-white/5 border border-white/10" data-aos="zoom-in">
+        <h3 class="text-2xl font-bold mb-4">UI Component Collection</h3>
+        <p class="text-gray-400 mb-8 max-w-xl mx-auto text-lg">I build and maintain a massive library of small reusable utilities and modern UI components. Check them all out on my GitHub.</p>
+        <a href="https://github.com/sbbhatanagar-cpu" target="_blank" class="inline-flex items-center gap-3 text-white font-bold text-xl hover:text-blue-400 transition-colors">
+            <i data-lucide="github" class="w-8 h-8"></i> View All Components on GitHub &rarr;
+        </a>
+    </div>
+</section>
+
+    <section class="py-32 bg-white text-black px-6 rounded-[4rem] mx-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-bold mb-12">Learning Journey</h2>
+                <div class="space-y-10 border-l-2 border-black/10 pl-8">
+                    <div>
+                        <h4 class="text-xl font-bold">Self-Learning Web Developer</h4>
+                        <p class="text-gray-500 font-medium mb-4">Duration: Ongoing</p>
+                        <ul class="text-gray-700 space-y-3">
+                            <li>• Built multiple frontend projects</li>
+                            <li>• Transitioning from static to dynamic applications</li>
+                            <li>• Practicing backend API development</li>
+                            <li>• Understanding authentication and database management</li>
+                            <li>• Regular GitHub commits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-12">Currently Learning</h2>
+                <div class="grid grid-cols-1 gap-4 text-lg">
+                    <div class="p-6 rounded-[1.5rem] bg-black/5 flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-blue-600"></div> Advanced MERN Architecture
+                    </div>
+                    <div class="p-6 rounded-[1.5rem] bg-black/5 flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-blue-600"></div> Authentication (JWT)
+                    </div>
+                    <div class="p-6 rounded-[1.5rem] bg-black/5 flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-blue-600"></div> API Security
+                    </div>
+                    <div class="p-6 rounded-[1.5rem] bg-black/5 flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-blue-600"></div> Deployment (Vercel, Render)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">Strengths</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="p-8 glass-dark rounded-[2rem] border border-white/5" data-aos="zoom-in">Strong frontend fundamentals</div>
+            <div class="p-8 glass-dark rounded-[2rem] border border-white/5" data-aos="zoom-in" data-aos-delay="100">Clean and structured coding style</div>
+            <div class="p-8 glass-dark rounded-[2rem] border border-white/5" data-aos="zoom-in" data-aos-delay="200">Fast learner</div>
+            <div class="p-8 glass-dark rounded-[2rem] border border-white/5" data-aos="zoom-in" data-aos-delay="300">Comfortable using AI for productivity</div>
+            <div class="p-8 glass-dark rounded-[2rem] border border-white/5 md:col-span-2" data-aos="zoom-in" data-aos-delay="400">Focused on continuous improvement</div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6 text-center max-w-4xl mx-auto">
+        <h2 class="text-5xl md:text-6xl font-bold mb-16 text-gradient" data-aos="fade-up">Let's Connect</h2>
+        <div class="flex flex-wrap justify-center gap-8" data-aos="fade-up">
+            <a href="mailto:sb.bhatanagar@gmail.com" class="flex items-center gap-3 px-8 py-4 rounded-full glass-dark hover:bg-white/10 transition-all border border-white/10">
+                <i data-lucide="mail"></i> Email
+            </a>
+            <button onclick="toggleModal()" class="flex items-center gap-3 px-8 py-4 rounded-full glass-dark hover:bg-white/10 transition-all border border-white/10">
+                <i data-lucide="phone"></i> Phone
+            </button>
+            <a href="https://www.linkedin.com/in/bhavishya-bhatnagar-3898b122a" target="_blank" class="flex items-center gap-3 px-8 py-4 rounded-full glass-dark hover:bg-white/10 transition-all border border-white/10">
+                <i data-lucide="linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/sbbhatanagar-cpu" target="_blank" class="flex items-center gap-3 px-8 py-4 rounded-full glass-dark hover:bg-white/10 transition-all border border-white/10">
+                <i data-lucide="github"></i> GitHub
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-600 text-sm">
+        <p>&copy; 2024 Bhavishya Bhatnagar. Built with Modern Tech.</p>
+    </footer>
+
+    <div id="phoneModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-6">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="toggleModal()"></div>
+        <div class="bg-zinc-900 border border-white/10 rounded-[2.5rem] p-10 max-w-sm w-full relative z-10 shadow-2xl">
+            <h3 class="text-2xl font-bold mb-8 text-center text-white">Contact Info</h3>
+            <div class="space-y-4">
+                <a href="tel:+919756686683" class="flex items-center justify-center gap-3 w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-colors">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i> Call Now
+                </a>
+                <a href="https://wa.me/919756686683" target="_blank" class="flex items-center justify-center gap-3 w-full py-4 bg-green-500 text-white rounded-2xl font-bold hover:bg-green-600 transition-colors">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp
+                </a>
+                <button onclick="toggleModal()" class="w-full py-2 text-gray-500 hover:text-white text-sm mt-4">Close Window</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        lucide.createIcons();
+        AOS.init({ duration: 1000, once: true });
+
+        function toggleModal() {
+            const modal = document.getElementById('phoneModal');
+            modal.classList.toggle('hidden');
+            modal.classList.toggle('flex');
+        }
+    </script>
+</body>
+</html>
